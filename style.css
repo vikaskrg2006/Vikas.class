@@ -1,0 +1,848 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  position: relative;
+  background-color: white;
+}
+.hackett {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.hero-heading {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-size: 5rem;
+  font-family: sans-serif;
+  font-weight: 900;
+  color: white;
+}
+.car-1- {
+  width: 100%;
+  height: 100vh;
+  z-index: -1;
+  position: absolute;
+  top: 0;
+  object-fit: cover;
+  filter: brightness(0.7);
+}
+.the-racer-section {
+  width: 100%;
+  height: 150vh;
+  /* border: 2px solid black; */
+}
+.the-racer {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  font-weight: 900;
+  font-size: 2rem;
+  /* padding-bottom: 10px; */
+  font-family: sans-serif;
+  justify-content: center;
+  align-items: center;
+  /* border: 1px solid red; */
+}
+.the-border {
+  width: 70px;
+  margin-top: -50px;
+  margin-left: 660px;
+  border: 3px solid red;
+}
+.lance-stroll-section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  /* border: 2px solid green; */
+}
+.lance-stroll-left {
+  width: 60%;
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  /* border: 2px solid red; */
+}
+.jcb {
+  width: 50%;
+  height: 90%;
+  margin-top: 50px;
+  margin-left: 330px;
+}
+.num {
+  width: 30%;
+  height: 25%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  font-family: sans-serif;
+  font-size: 25rem;
+  margin-left: 100px;
+  margin-top: 1000px;
+  position: absolute;
+  top: 0;
+  color: red;
+  /* border: 2px solid red; */
+}
+.sad {
+  width: 25%;
+  height: 15%;
+  z-index: 1;
+  margin-left: 300px;
+  margin-top: 1310px;
+  position: absolute;
+  top: 0;
+  /* border: 2px solid red; */
+}
+.sad- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.lance-stroll {
+  width: 40%;
+  height: 23vh;
+  z-index: 1;
+  font-family: sans-serif;
+  margin-left: 740px;
+  margin-top: 830px;
+  position: absolute;
+  top: 0;
+  /* border: 2px solid yellow; */
+}
+.lance01 {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  align-items: end;
+  font-size: 6rem;
+  font-weight: 900;
+  /* border: 2px solid red; */
+}
+.stroll02 {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  align-items: last baseline;
+  padding-left: 70px;
+  font-size: 6rem;
+  font-weight: 900;
+  /* border: 2px solid red; */
+}
+.lance-stroll-right {
+  width: 40%;
+  height: 100%;
+  /* border: 2px solid yellow; */
+}
+.bio {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  margin-top: 210px;
+  /* border: 2px solid black; */
+}
+.bio1 {
+  font-family: sans-serif;
+}
+.bio2 {
+  font-weight: 100;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+.race {
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+  /* border: 2px solid black; */
+}
+.bio01 {
+  width: 100px;
+  height: 0px;
+  margin-bottom: 10px;
+  border: 2px solid rgb(52, 175, 224);
+}
+.bio02 {
+  display: flex;
+}
+.bio03 {
+  display: flex;
+}
+.bio04 {
+  display: flex;
+}
+.bio05 {
+  display: flex;
+}
+.bio06 {
+  display: flex;
+}
+.font {
+  font-size: 20px;
+}
+.font01 {
+  font-size: 20px;
+}
+.section-01 {
+  width: 100%;
+  height: 100vh;
+  margin-top: 300px;
+  /* border: 2px solid black; */
+}
+.top {
+  width: 100%;
+  height: 35vh;
+  display: flex;
+  font-family: sans-serif;
+  /* border: 2px solid red; */
+}
+.champion01 {
+  width: 250px;
+  height: 200px;
+  display: flex;
+  margin-top: 75px;
+  margin-left: 540px;
+  position: absolute;
+  /* border: 2px solid red; */
+}
+.champion-15- {
+  font-size: 4rem;
+  font-weight: 900;
+  rotate: -90deg;
+  margin-left: 50px;
+}
+.champion-fia {
+  display: flex;
+  margin-left: -90px;
+  font-weight: 600;
+}
+.champion02 {
+  width: 260px;
+  height: 200px;
+  display: flex;
+  margin-top: 70px;
+  margin-left: 1140px;
+  /* border: 2px solid red; */
+}
+.champion-16 {
+  font-size: 4rem;
+  font-weight: 900;
+  rotate: -90deg;
+  margin-left: 50px;
+}
+.champion-f3 {
+  /* width: 600px;
+  height: 100px; */
+  display: flex;
+  margin-left: -90px;
+  font-weight: 600;
+  /* border: 2px solid red; */
+}
+.mid {
+  width: 100%;
+  height: 35vh;
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats {
+  width: 90px;
+  height: 300px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: column;
+  align-items: center;
+  /* border: 2px solid red; */
+}
+.stats1 {
+  width: 300px;
+  height: 50px;
+  font-family: sans-serif;
+  display: flex;
+  rotate: -90deg;
+  margin-bottom: 80px;
+  /* border: 2px solid red; */
+}
+
+.border {
+  width: 0%;
+  height: 40px;
+  margin-left: 10px;
+  border: 2px solid rgb(52, 175, 224);
+}
+.line1 {
+  width: 270px;
+  height: 0px;
+  border: 1px solid black;
+}
+.line2 {
+  width: 270px;
+  height: 0px;
+  border: 1px solid black;
+}
+.line3 {
+  width: 270px;
+  height: 0px;
+  border: 1px solid black;
+}
+.line4 {
+  width: 270px;
+  height: 0px;
+  border: 1px solid black;
+}
+.line5 {
+  width: 300px;
+  height: 0px;
+  border: 1px solid black;
+}
+.line-mov1 {
+  width: 100px;
+  height: 0px;
+  position: absolute;
+  margin-top: 100px;
+  margin-left: 220px;
+  rotate: 110deg;
+  border: 1px solid red;
+}
+.line-mov2 {
+  width: 100px;
+  height: 0px;
+  position: absolute;
+  margin-left: 560px;
+  margin-bottom: 120px;
+  rotate: 110deg;
+  border: 1px solid rgb(52, 175, 224);
+}
+.line-mov3 {
+  width: 100px;
+  height: 0px;
+  position: absolute;
+  margin-top: 100px;
+  margin-left: 830px;
+  rotate: 110deg;
+  border: 1px solid red;
+}
+.line-mov4 {
+  width: 100px;
+  height: 0px;
+  position: absolute;
+  margin-left: 1170px;
+  margin-bottom: 120px;
+  rotate: 110deg;
+  border: 1px solid rgb(0, 34, 255);
+}
+.ring1 {
+  width: 30px;
+  height: 30px;
+  background-color: red;
+  border-radius: 100%;
+  border: 1px solid rgb(52, 175, 224);
+  /* border: 1px solid black; */
+}
+.ring2 {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  background-color: rgb(6, 205, 245);
+  /* border: 1px solid black; */
+}
+.ring3 {
+  width: 30px;
+  height: 30px;
+  background-color: red;
+  border-radius: 100%;
+  /* border: 1px solid black; */
+}
+.ring4 {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(0, 34, 255);
+  border-radius: 100%;
+  /* border: 1px solid black; */
+}
+
+.bottom {
+  width: 100%;
+  height: 35vh;
+  display: flex;
+  font-family: sans-serif;
+  /* border: 2px solid red; */
+}
+.champion1 {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  margin-top: -30px;
+  margin-left: 170px;
+  position: absolute;
+  /* border: 2px solid red; */
+}
+.champion-14 {
+  font-size: 4rem;
+  font-weight: 900;
+  rotate: -90deg;
+  margin-left: 50px;
+}
+.champion-f4 {
+  display: flex;
+  margin-left: -90px;
+  font-weight: 600;
+}
+.champion2 {
+  width: 350px;
+  height: 200px;
+  display: flex;
+  margin-top: -30px;
+  margin-left: 770px;
+  /* border: 2px solid red; */
+}
+.champion-15 {
+  font-size: 4rem;
+  font-weight: 900;
+  rotate: -90deg;
+  margin-left: 50px;
+}
+.champion-f {
+  /* width: 600px;
+  height: 100px; */
+  display: flex;
+  margin-left: -90px;
+  font-weight: 600;
+  /* border: 2px solid red; */
+}
+.section-02 {
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  /* border: 2px solid black; */
+}
+.oris-left {
+  flex: 1;
+  /* border: 2px solid red; */
+}
+.racewear {
+  width: 500px;
+  height: 500px;
+  display: flex;
+  margin-top: 50px;
+  margin-left: 220px;
+}
+.race- {
+  width: 100%;
+  height: 85vh;
+  object-fit: cover;
+  filter: brightness(0.7);
+  z-index: -2;
+}
+.oris-right {
+  flex: 1;
+}
+.really {
+  width: 590px;
+  height: 300px;
+  font-family: sans-serif;
+  display: flex;
+  z-index: -5;
+  padding-inline: 20px;
+  margin-top: 320px;
+}
+.comma {
+  width: 250px;
+  height: 250px;
+  margin-top: 110px;
+  margin-left: 630px;
+  position: absolute;
+  object-fit: cover;
+  rotate: 6deg;
+  z-index: -1;
+}
+.section-03 {
+  min-width: 100%;
+  height: 220vh;
+  position: relative;
+  /* border: 2px solid red;  */
+}
+.racing {
+  width: 500px;
+  height: 100px;
+  display: flex;
+  font-size: 2rem;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  /* border: 2px solid red; */
+}
+.racing-bor {
+  width: 50px;
+  margin-top: 40px;
+  margin-left: -240px;
+  position: absolute;
+  /* border: 2px solid red;  */
+}
+/* .heading {
+  font-family: sans-serif;
+  color: white;
+  } */
+.the {
+  width: 530px;
+  height: 250px;
+  margin-left: 90px;
+  font-size: 8rem;
+  margin-top: -40px;
+  font-weight: 900;
+  position: absolute;
+  font-family: sans-serif;
+}
+.the01 {
+  margin-top: -60px;
+  margin-left: 170px;
+}
+.visit-site {
+  width: 180px;
+  height: 50px;
+  font-family: sans-serif;
+  margin-left: 350px;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: white;
+  background-color: rgb(10, 10, 64);
+  align-items: center;
+  justify-content: center;
+  margin-top: 350px;
+  position: absolute;
+  /* border: 2px solid black; */
+}
+.box {
+  width: 930px;
+  height: 800px;
+  margin-top: 70px;
+  position: absolute;
+  right: 0;
+  z-index: -4;
+  /* margin-left: 560px; */
+  background-color: red;
+  /* border: 10px solid red; */
+}
+.car-racing {
+  width: 100%;
+  height: 500px;
+  /* margin-top: -650px; */
+  /* margin-left: 60px; */
+  object-fit: cover;
+  display: flex;
+  position: absolute;
+  left: 0;
+  top: 300px;
+  /* border: 2px solid yellow; */
+}
+.car-jcb- {
+  width: 100%;
+  height: 500px;
+
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.car-driver {
+  width: 250px;
+  height: 580px;
+  /* margin-top: -680px; */
+  /* margin-left: 60px; */
+  position: absolute;
+  left: 50px;
+  top: 300px;
+  /* border: 2px solid black; */
+}
+.car-driver- {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.roll-fo-honour {
+  width: 750px;
+  height: 370px;
+  margin-top: 750px;
+  margin-left: 300px;
+  display: flex;
+  font-family: sans-serif;
+  /* border: 2px solid black; */
+}
+.roll-left {
+  flex: 1;
+  /* border: 2px solid yellow; */
+}
+.roll-heading {
+  font-weight: 900;
+}
+.roll-1 {
+  line-height: 25px;
+}
+.roll-2 {
+  line-height: 25px;
+  padding-top: 15px;
+}
+.roll-3 {
+  line-height: 25px;
+  padding-top: 30px;
+}
+.roll-4 {
+  line-height: 25px;
+  padding-top: 15px;
+}
+.roll-right {
+  flex: 1;
+  /* border: 2px solid yellow; */
+}
+.section-04 {
+  width: 100%;
+  height: 160vh;
+  /* border: 2px solid black; */
+}
+.gallery {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  font-size: 2rem;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  /* border: 2px solid red; */
+}
+.gallery-bor {
+  width: 50px;
+  margin-top: 40px;
+  margin-left: -100px;
+  position: absolute;
+  border: 2px solid red;
+}
+.my-world {
+  width: 530px;
+  height: 250px;
+  margin-left: 700px;
+  font-size: 8rem;
+  margin-top: -40px;
+  font-weight: 900;
+  position: absolute;
+  font-family: sans-serif;
+}
+.my-01 {
+  margin-top: -60px;
+  margin-left: 80px;
+}
+.racing-man {
+  width: 1000px;
+  height: 650px;
+  display: flex;
+  margin-top: 130px;
+  margin-left: 100px;
+  /* border: 2px solid red; */
+}
+.racing-man- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.all-img {
+  width: 95%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 20px;
+  margin-left: 70px;
+  /* border: 2px solid black; */
+}
+.img-01 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-01- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-02 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-02- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-03 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-03- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-04 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-04- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-05 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-05- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-06 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-06- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-07 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-07- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-08 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-08- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.img-09 {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  object-fit: cover;
+  /* border: 2px solid red; */
+}
+.img-09- {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid black; */
+}
+.bottom-border {
+  width: 100%;
+  height: 17vh;
+  background-color: rgb(7, 5, 72);
+}
+.bottom-center {
+  width: 450px;
+  height: 50px;
+  display: flex;
+  letter-spacing: 4px;
+  align-items: flex-end;
+  justify-content: center;
+  font-family: sans-serif;
+  margin-left: 550px;
+  /* border: 2px solid black; */
+}
+.will-01 {
+  color: white;
+}
+.mar-02 {
+  color: red;
+}
+.rac-03 {
+  color: rgb(18, 175, 214);
+}
+.border-line {
+  width: 400px;
+  height: 50px;
+  margin-left: 570px;
+  /* border: 2px solid red; */
+}
+.line-01 {
+  margin-top: 4px;
+  border: 2px solid rgb(18, 175, 214);
+}
+.line-02 {
+  margin-top: 4px;
+  border: 2px solid rgb(18, 175, 214);
+}
+.line-03 {
+  margin-top: 4px;
+  border: 2px solid red;
+}
+.line-04 {
+  margin-top: 4px;
+  border: 2px solid rgb(18, 175, 214);
+}
+.line-05 {
+  margin-top: 4px;
+  border: 2px solid rgb(18, 175, 214);
+}
+@media screen and (max-width: 1350px) {
+  .section-01 {
+    display: flex;
+    flex-direction: column;
+  }
+}
